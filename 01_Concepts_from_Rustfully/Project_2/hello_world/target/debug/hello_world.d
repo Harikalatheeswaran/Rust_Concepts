@@ -1,0 +1,1 @@
+C:\Users\uif52512\Desktop\Rust_Codes\01_Rust_Programming\Rust_Concepts\01_Concepts_from_Rustfully\Project_2\hello_world\target\debug\hello_world.exe: C:\Users\uif52512\Desktop\Rust_Codes\01_Rust_Programming\Rust_Concepts\01_Concepts_from_Rustfully\Project_2\hello_world\src\main.rs
